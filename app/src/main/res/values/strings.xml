@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AUNN</string>
+
+    <!-- Main Screen -->
+    <string name="settings_cd">Settings</string>
+    <string name="previous_month_cd">Previous month</string>
+    <string name="next_month_cd">Next month</string>
+    <string name="pick_month_title">Select Month</string>
+    <string name="month_current_cd">%1$s, current month</string>
+    <string name="previous_year_cd">Previous year</string>
+    <string name="next_year_cd">Next year</string>
+    <string name="this_month">This month</string>
+    <string name="add_expense_cd">Add expense</string>
+    <string name="delete_expense_cd">Delete expense</string>
+    <string name="delete_expense_item_cd">Delete %1$s</string>
+    <string name="empty_expenses_title">No expenses yet</string>
+    <string name="empty_expenses_subtitle">Tap + to add your first expense this month</string>
+    <string name="today_label">Today</string>
+    <string name="day_header_format">Day %1$d</string>
+    <string name="expense_deleted_message">Deleted \"%1$s\"</string>
+    <string name="undo">Undo</string>
+
+    <!-- Bottom Summary Bar -->
+    <string name="total_this_month">Total this month</string>
+    <string name="to_pay_label">To pay: %1$s</string>
+    <string name="over_budget_label">Over target: %1$s</string>
+    <string name="target_caption">Target: %1$s</string>
+
+    <!-- Add / Edit Expense Sheet -->
+    <string name="add_expense_title">Add Expense</string>
+    <string name="edit_expense_title">Edit Expense</string>
+    <string name="what_is_it_for_label">What is it for?</string>
+    <string name="what_is_it_for_placeholder">e.g. Cơm sườn, Coffee…</string>
+    <string name="suggestions_label">Suggestions</string>
+    <string name="suggestion_select_action">Use suggestion</string>
+    <string name="suggestion_delete_action">Delete suggestion</string>
+    <string name="suggestion_with_amount_cd">%1$s, %2$s</string>
+    <string name="delete_suggestion_title">Delete suggestion?</string>
+    <string name="delete_suggestion_message">Remove \"%1$s\" from saved suggestions? Your existing expenses won\'t be affected.</string>
+    <string name="day_label">Day</string>
+    <string name="day_today_cd">Day %1$d, Today</string>
+    <string name="pick_day_title">Select Day</string>
+    <string name="amount_label">Amount</string>
+    <string name="add_note_cd">Add %1$s</string>
+    <string name="mode_notes">VND Notes</string>
+    <string name="mode_manual">Manual (×1,000)</string>
+    <string name="manual_amount_label">Amount in thousands</string>
+    <string name="manual_amount_hint">Enter 1 for 1,000 ₫ (e.g. 35 = 35,000 ₫)</string>
+    <string name="undo_note">Undo</string>
+    <string name="clear_amount">Clear</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">Settings</string>
+    <string name="monthly_target_label">Monthly target</string>
+    <string name="monthly_target_helper">\"To pay\" shows monthly target − monthly total</string>
+    <string name="reset_default_target">Reset to 4,000,000 ₫</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_label">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_vietnamese">Tiếng Việt</string>
+
+    <!-- Data Backup / Restore / Export -->
+    <string name="data_section_label">Data</string>
+    <string name="backup_json">Backup</string>
+    <string name="restore_json">Restore</string>
+    <string name="export_xlsx_month">Export Excel (%1$s)</string>
+    <string name="backup_success_message">Backed up %1$d expenses</string>
+    <string name="backup_error_message">Could not save backup file</string>
+    <string name="restore_invalid_message">Backup file is invalid or unreadable</string>
+    <string name="restore_confirm_title">Replace all data?</string>
+    <string name="restore_confirm_message">This will replace all existing expenses, suggestions, and settings with %1$d expenses and %2$d suggestions from the backup.</string>
+    <string name="restore_confirm_action">Replace</string>
+    <string name="restore_success_message">Restored %1$d expenses</string>
+    <string name="restore_error_message">Could not restore backup</string>
+    <string name="export_xlsx_success_message">Exported %1$d expenses for %2$s</string>
+    <string name="export_xlsx_error_message">Could not export Excel file</string>
+
+    <!-- XLSX Labels -->
+    <string name="xlsx_col_date">Date</string>
+    <string name="xlsx_col_day">Day</string>
+    <string name="xlsx_col_description">Description</string>
+    <string name="xlsx_col_amount">Amount (VND)</string>
+    <string name="xlsx_row_total">Total</string>
+    <string name="xlsx_row_target">Target</string>
+    <string name="xlsx_row_to_pay">To Pay</string>
+    <string name="app_version_footer">AUNN v%1$s</string>
+</resources>
